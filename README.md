@@ -4,7 +4,7 @@
 
 This repository is the download page: the installer is under **Releases**.
 
-**Newest version: 1.1.0** (December 2026).
+**Newest version: 1.1.1** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
@@ -14,7 +14,7 @@ Keywords: seafarer CV, seaman resume, maritime CV maker, sea service record, sea
 
 ## What it is
 
-You type your details, your sea service and your papers into simple forms. The program adds up your sea time for each rank and each ship type, shows the papers that are near their expiry date, and prints the CV or saves it as PDF, on A4 or Letter paper.
+You type your details, your sea service and your papers into simple forms. The program sorts your sea service by date, shows the papers that are near their expiry date, and prints the CV or saves it as PDF, on A4 or Letter paper.
 
 ## Download and install
 
@@ -24,14 +24,14 @@ A newer version installs over the old one. Your CV file and Pro stay. The file `
 
 ## How to use
 
-1. Start Seafarer CV. Press **New CV**, or **Import from Excel**.
+1. Start Seafarer CV. Press **New CV**. Pro can also **Import from Excel**.
 2. Fill in each section on the left, then press **Save**. Your CV is one file ending `.seafarercv`, in the folder you choose.
 3. Press **Make CV**. Choose the layout and A4 or Letter, then **Print** or **Save as PDF**.
 
 ## What it does
 
 - Forms for personal details, sea service, licences, certificates, endorsements, STCW certificates, training, medicals, travel documents, visas, vaccinations, English test, education, references and next of kin. Your own lines and your own sections for anything else.
-- Sea time: you never type a duration. Sign-on and sign-off days both count. Totals for all sea time, by rank and by ship type.
+- Sea time: you never type a duration. Sign-on and sign-off days both count. Pro: totals for all sea time, by rank and by ship type.
 - Expired papers show in red, papers with less than 6 months left in amber. **Papers by expiry** lists them, soonest first.
 - **Things to check**: contracts that overlap, a sign-off before the sign-on, the same document number twice.
 - A scan of each paper can be kept with it.
@@ -41,7 +41,7 @@ A newer version installs over the old one. Your CV file and Pro stay. The file `
 
 ## Free and Pro
 
-Free: the forms for your sea service and your papers, the checks, the Excel import, and your CV in the Plain layout (made for crewing agencies). Print it or save it as PDF.
+Free: the forms for your sea service and your papers, the check of papers near expiry, and your CV in the Plain layout (made for crewing agencies). Print it or save it as PDF.
 
 Pro adds:
 
@@ -50,6 +50,8 @@ Pro adds:
 - the CV with copies of your papers, in one PDF
 - bank accounts and the Philippine government numbers (TIN, SSS, PhilHealth, Pag-IBIG)
 - the full copy for the crewing office: your bank accounts, government numbers and next of kin on the printout
+- Import from Excel
+- sea time totals, by rank and by ship type, on screen and on the CV
 
 Pro is USD 5, one payment, bought on [captainmunar.com](https://captainmunar.com/seafarer-papers/seafarer-cv/). You get a licence key. In the program press **I have a licence key**, paste the key and press **Unlock Pro**. One key, one computer. You can move it to a new computer yourself, up to 3 times a year. Pro works 12 months offline.
 
