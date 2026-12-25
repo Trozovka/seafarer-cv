@@ -4,7 +4,7 @@
 
 This repository is the download page: the installer is under **Releases**.
 
-**Newest version: 1.1.1** (December 2026).
+**Newest version: 1.2.0** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
@@ -41,10 +41,11 @@ A newer version installs over the old one. Your CV file and Pro stay. The file `
 
 ## Free and Pro
 
-Free: the forms for your sea service and your papers, the check of papers near expiry, and your CV in the Plain layout (made for crewing agencies). Print it or save it as PDF.
+Free: the forms for your sea service and your papers, with 3 ships and 5 STCW certificates, the check of all your papers near expiry, and your CV in the Plain layout (made for crewing agencies). Print it or save it as PDF. Free holds 3 ships and 5 certificates. Pro holds all of them.
 
 Pro adds:
 
+- all your ships and all your STCW certificates
 - the Modern and Classic layouts
 - the CV as a Word file
 - the CV with copies of your papers, in one PDF
@@ -52,6 +53,8 @@ Pro adds:
 - the full copy for the crewing office: your bank accounts, government numbers and next of kin on the printout
 - Import from Excel
 - sea time totals, by rank and by ship type, on screen and on the CV
+
+A file that already holds more keeps all of them: you see, correct and delete every one. Only adding a new one asks for Pro. The free CV prints the newest 3 ships and the first 5 certificates of your list.
 
 Pro is USD 5, one payment, bought on [captainmunar.com](https://captainmunar.com/seafarer-papers/seafarer-cv/). You get a licence key. In the program press **I have a licence key**, paste the key and press **Unlock Pro**. One key, one computer. You can move it to a new computer yourself, up to 3 times a year. Pro works 12 months offline.
 
