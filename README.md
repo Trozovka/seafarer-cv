@@ -4,7 +4,7 @@
 
 This repository is the download page: the installer is under **Releases**.
 
-**Newest version: 1.2.0** (December 2026).
+**Newest version: 1.2.1** (January 2027).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
@@ -24,7 +24,7 @@ A newer version installs over the old one. Your CV file and Pro stay. The file `
 
 ## How to use
 
-1. Start Seafarer CV. Press **New CV**. Pro can also **Import from Excel**.
+1. Start Seafarer CV. Press **New CV**. Pro can also **Import Seafarer CV list**, an Excel file you fill in.
 2. Fill in each section on the left, then press **Save**. Your CV is one file ending `.seafarercv`, in the folder you choose.
 3. Press **Make CV**. Choose the layout and A4 or Letter, then **Print** or **Save as PDF**.
 
@@ -36,7 +36,7 @@ A newer version installs over the old one. Your CV file and Pro stay. The file `
 - **Things to check**: contracts that overlap, a sign-off before the sign-on, the same document number twice.
 - A scan of each paper can be kept with it.
 - Signature: sign on the screen or load a picture, and print it with the date at the end of the CV.
-- "Leave out private numbers" is on at the start, so the national ID and contract numbers stay off the CV.
+- "Leave out private numbers" is on at the start, so the national ID, contract numbers and the date of birth of your next of kin stay off the CV.
 - Backup everything and Restore. Night screen.
 
 ## Free and Pro
@@ -51,7 +51,7 @@ Pro adds:
 - the CV with copies of your papers, in one PDF
 - bank accounts and the Philippine government numbers (TIN, SSS, PhilHealth, Pag-IBIG)
 - the full copy for the crewing office: your bank accounts, government numbers and next of kin on the printout
-- Import from Excel
+- Import Seafarer CV list: an Excel file you fill in (the program saves an empty one for you). It cannot read other Excel files, such as a company's own application form
 - sea time totals, by rank and by ship type, on screen and on the CV
 
 A file that already holds more keeps all of them: you see, correct and delete every one. Only adding a new one asks for Pro. The free CV prints the newest 3 ships and the first 5 certificates of your list.
