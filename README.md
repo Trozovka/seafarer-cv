@@ -4,7 +4,9 @@
 
 This repository is the download page: the installer is under **Releases**.
 
-**Newest version: 1.2.1** (January 2027).
+**Newest version: 1.2.2** (January 2027).
+
+**New in 1.2.2:** a new icon with the letters CV, livelier colours, and a coloured sign for each part of the list.
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
