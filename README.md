@@ -10,6 +10,24 @@ By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.c
 
 Keywords: seafarer CV, seaman resume, maritime CV maker, sea service record, sea time calculator, crewing agency CV, manning agency application, ship officer CV, STCW certificates list, document expiry list, offline, Windows.
 
+## What Seafarer CV does
+
+Seafarer CV keeps your sea service, certificates and papers in one place and makes the CV from them, on a Windows computer.
+
+- Sea service sorted by date, with the time of each contract worked out.
+- Licences, flag endorsements, STCW certificates, training, medicals, passport, seaman's book, visas, vaccinations, English test, education, references, next of kin. Your own lines and sections.
+- Papers that run out are amber under 6 months and red when they are out of date.
+- It finds contracts that overlap, a sign-off before the sign-on and a number used twice, and shows what is still missing.
+- Photo, signature, and a scan kept with each paper. Private numbers can be left out.
+- A4 or Letter, print, PDF. Backup, and Undo on deletes.
+- With Pro: all your ships and certificates, sea time by rank and by ship type, two more layouts, Word, the CV with copies of the papers in one PDF, bank and government numbers, a full copy for the crewing office, and your list from Excel.
+
+Every seafarer knows the evening of typing the same twenty contracts into one more form.
+
+It does not fill in a company's own application form, and it sends nothing. Free for 3 ships and 5 STCW certificates; Pro is one payment, no subscription.
+
+<img src="docs/what-it-does.png" width="520" alt="What Seafarer CV does, in short. The same points stand in the text above.">
+
 ---
 
 ## What it is
@@ -30,14 +48,16 @@ A newer version installs over the old one. Your CV file and Pro stay. The file `
 
 ## What it does
 
-- Forms for personal details, sea service, licences, certificates, endorsements, STCW certificates, training, medicals, travel documents, visas, vaccinations, English test, education, references and next of kin. Your own lines and your own sections for anything else.
+- Forms for personal details, position and availability, profile summary, sea service, licences, certificates, endorsements, STCW certificates, training, medicals, travel documents, visas, vaccinations, English test, education, references and next of kin. Your own lines and your own sections for anything else.
 - Sea time: you never type a duration. Sign-on and sign-off days both count. Pro: totals for all sea time, by rank and by ship type.
 - Expired papers show in red, papers with less than 6 months left in amber. **Papers by expiry** lists them, soonest first.
 - **Things to check**: contracts that overlap, a sign-off before the sign-on, the same document number twice.
-- A scan of each paper can be kept with it.
+- **How complete is my CV**: a percentage, and a list of what is still missing.
+- A scan of each paper can be kept with it. Your photo on the CV.
+- **Hide from CV**: a record stays in your file but is not printed.
 - Signature: sign on the screen or load a picture, and print it with the date at the end of the CV.
 - "Leave out private numbers" is on at the start, so the national ID, contract numbers and the date of birth of your next of kin stay off the CV.
-- Backup everything and Restore. Night screen.
+- Backup everything and Restore. The last 5 copies of your file are kept. Night screen. A sample CV to look at first.
 
 ## Free and Pro
 
@@ -56,7 +76,7 @@ Pro adds:
 
 A file that already holds more keeps all of them: you see, correct and delete every one. Only adding a new one asks for Pro. The free CV prints the newest 3 ships and the first 5 certificates of your list.
 
-Pro is USD 5, one payment, bought on [captainmunar.com](https://captainmunar.com/seafarer-papers/seafarer-cv/). You get a licence key. In the program press **I have a licence key**, paste the key and press **Unlock Pro**. One key, one computer. You can move it to a new computer yourself, up to 3 times a year. Pro works 12 months offline.
+Pro is USD 8, one payment, bought on [captainmunar.com](https://captainmunar.com/seafarer-papers/seafarer-cv/). You get a licence key. In the program press **I have a licence key**, paste the key and press **Unlock Pro**. One key, one computer. You can move it to a new computer yourself, up to 3 times a year. Pro works 12 months offline.
 
 A CV is passed around, so bank details and government numbers never print by themselves. Make CV opens on **CV to send to companies**, where they are left out.
 
